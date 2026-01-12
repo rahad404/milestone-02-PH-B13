@@ -1,0 +1,36 @@
+/* h1{    text-align: center;} */
+h1::after{
+    content: '[12-jan-2026]';
+    font-size: small;
+    color: gray;
+}
+
+.calender{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-gap: 5px;
+}
+
+.day{
+    background-color: aquamarine;
+}
+.day, .date{
+    border: 1.5px solid gray;
+    border-radius: 5px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cur{
+    background-color: brown;
+    color: aliceblue;
+    font-weight: 800;
+}
+
+.day:hover, 
+.date:hover{
+    transform: scale(1.03);
+    border: 2px solid black;
+    transition: 0.3s;
+}
